@@ -7,7 +7,7 @@ COPY requirements.txt /app/requirements.txt
 RUN pip install --no-cache-dir -r /app/requirements.txt
 COPY . /app
 
-# Your program. Each line of `parameters` replaces CMD and reaches it as
+# Your program. Each of maestro.toml's `lines` replaces CMD and reaches it as
 # arguments; -u prints as it goes, so logs can be followed.
 ENTRYPOINT ["python", "-u", "/app/main.py"]
 
