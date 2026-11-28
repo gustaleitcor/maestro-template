@@ -10,7 +10,7 @@ WORKDIR /work
 
 COPY main.py /app/main.py
 
-# The program. Each line of `parameters` replaces CMD and reaches it as
+# The program. Each of maestro.toml's `lines` replaces CMD and reaches it as
 # arguments.
 ENTRYPOINT ["python", "/app/main.py"]
 
