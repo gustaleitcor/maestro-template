@@ -32,7 +32,7 @@ outputs = ["out.txt"]
 # retries = 0
 
 # Variables of each container's environment. Names can't start with
-# MAESTRO_, which Maestro sets itself (MAESTRO_CPUS, MAESTRO_TIME, ...).
+# MAESTRO_, which Maestro sets itself (MAESTRO_CPUS, MAESTRO_TIMEOUT, ...).
 # env = { SEED = "42" }
 
 # "per-line" keeps each line's outputs in a directory of its own. "shared"
