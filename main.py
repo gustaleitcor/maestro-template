@@ -1,7 +1,7 @@
 """Solves one knapsack instance with mip and writes its solution to
 results/<instance>-<capacity>.json.
 
-Its arguments are one line of `parameters` from maestro.toml, or one that
+Its arguments are one of the `lines` of maestro.toml, or one that
 genvrs.py yielded: `small`, `large --capacity 300 --time-limit 60`.
 """
 

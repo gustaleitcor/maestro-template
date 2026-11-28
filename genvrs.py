@@ -1,4 +1,4 @@
-"""Computes lines of parameters: every instance, with tighter and looser sacks.
+"""Computes lines: every instance, with tighter and looser sacks.
 
 Maestro calls genvrs() once, when it builds the image, and starts a container
 per string it yields. It runs with Python's standard library and this repo's
@@ -15,7 +15,7 @@ SCALES: tuple[float, ...] = (0.25, 0.5, 2)
 
 
 class Config:
-    """How each line runs: the keys of maestro.toml but machines, parameters
+    """How each line runs: the keys of maestro.toml but machines, lines
     and generator. None is maestro.toml's value, or its default; anything
     else overrides it. Each line runs with what the class holds when genvrs
     yields it."""
