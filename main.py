@@ -1,6 +1,6 @@
 """Stand-in for your program: waits, then writes a result.
 
-Its arguments are one line of `parameters` from maestro.toml.
+Its arguments are one of the `lines` of maestro.toml.
 """
 
 import argparse

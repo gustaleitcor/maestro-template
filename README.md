@@ -8,7 +8,7 @@ lines of many sizes to test the queue.
 | File | What it is |
 | --- | --- |
 | `Dockerfile` | Builds the image; your program is its `ENTRYPOINT` |
-| `maestro.toml` | Which machines, one container per line of `parameters`, which `outputs` to keep, and the other keys commented out |
+| `maestro.toml` | Which machines, one container per line of `lines`, which `outputs` to keep, and the other keys commented out |
 | `genvrs.py` | Optional: computes more lines instead of writing them out |
 | `main.py` | A stand-in program: `-t <seconds> <output file>` |
 | `requirements.txt` | Your program's Python dependencies |
@@ -22,7 +22,7 @@ maestro runs cancel <run> --line 2  # stop one line and leave the rest
 maestro runs keep <run>             # keep a run from expiring
 ```
 
-To try other parameters without pushing, send a `maestro.toml` or a
+To try other lines without pushing, send a `maestro.toml` or a
 generator from your computer: `maestro run <build> -c my.toml` or `-g
 genvrs.py`.
 
