@@ -41,10 +41,10 @@ take = [model.add_var(var_type=BINARY) for _ in items]
 model.objective = maximize(xsum(take[i] * real(instance.values[i]) for i in items))
 model += xsum(take[i] * real(instance.weights[i]) for i in items) <= real(capacity)
 
-# Maestro stops the line once its time (MAESTRO_TIME, in seconds) is up. The
+# Maestro stops the line once its time (MAESTRO_TIMEOUT, in seconds) is up. The
 # search ends 15 seconds before, so that the best solution found is written.
 seconds = args.time_limit
-if (limit := int(os.environ.get("MAESTRO_TIME", "0"))) > 0:
+if (limit := int(os.environ.get("MAESTRO_TIMEOUT", "0"))) > 0:
     seconds = min(seconds, max(1, limit - 15))
 
 status = model.optimize(max_seconds=seconds)

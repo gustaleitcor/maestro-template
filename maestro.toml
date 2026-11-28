@@ -23,7 +23,7 @@ cpus = 1
 memory = 512
 
 # The longest a line may run. Maestro stops it after that and ends it as
-# error. main.py reads it from MAESTRO_TIME and ends its search 15 seconds
+# error. main.py reads it from MAESTRO_TIMEOUT and ends its search 15 seconds
 # before, so "large --time-limit 120" stops on its own. Default: the server's
 # limit, a week unless the administrator set another.
 timeout = 2
