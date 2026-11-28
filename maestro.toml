@@ -39,9 +39,9 @@ outputs = ["out.txt"]
 # puts every line's in one tree for the run.
 # outputs_layout = "per-line"
 
-# How often a running line's logs and outputs are copied out, at least
-# "10m". Default: only when the line ends.
-# outputs_every = "30m"
+# When a line's logs and outputs are copied out: "once", when it ends, or
+# "continuous", while it runs too, as often as the administrator set.
+# outputs_mode = "once"
 
 # The file the image is built from. Default: Containerfile, or else
 # Dockerfile, at the root.
