@@ -8,9 +8,9 @@ lines = ["30", "60"]
 
 # What each line asks for. A machine holds them for the line, though the line
 # hardly uses them; keep them small on machines others are using.
-cpus   = 1
-memory = 64
-time   = "10m"
+cpus    = 1
+memory  = 64
+timeout = 10  # minutes
 
 # Copied out of each container when it ends.
 outputs = ["out.txt"]
