@@ -1,48 +1,16 @@
-# How Maestro runs the image this repo builds. Every key is optional.
+# Lines that only sleep, for trying Maestro without loading the machines.
+# Each line is the seconds its container sleeps.
 
 # Where it may run: names from `maestro machines list`. Default: any machine.
 # machines = ["dual"]
 
-# One container per line. A line replaces the image's CMD, so main.py gets it
-# as its arguments. No shell runs it: quotes group words, nothing else.
-lines = [
-  "-t 10 out.txt",
-  "-t 20 --label 'long run' out.txt",
-]
+lines = ["30", "60"]
 
-# More lines, computed: one per string that genvrs() yields in this file.
-# generator = "genvrs.py"
+# What each line asks for. A machine holds them for the line, though the line
+# hardly uses them; keep them small on machines others are using.
+cpus   = 1
+memory = 64
+time   = "10m"
 
-# Copied out of each container when it ends. What it prints is always kept.
+# Copied out of each container when it ends.
 outputs = ["out.txt"]
-
-# The rest are commented out, at their defaults.
-
-# What each container may use: whole CPU cores, and memory in MB. A line
-# starts once a machine has that much free, so ask for what you need.
-# cpus = 1
-# memory = 512
-
-# The longest a line may run, such as "90m" or "2h". Maestro then stops it.
-# Default: the server's limit, a week unless the administrator set another.
-# time = "2h"
-
-# How many times a line goes back to the queue when its machine is lost
-# under it, 0 to 5. Default: 0.
-# retries = 0
-
-# Variables of each container's environment. Names can't start with
-# MAESTRO_, which Maestro sets itself (MAESTRO_CPUS, MAESTRO_TIME, ...).
-# env = { SEED = "42" }
-
-# "per-line" keeps each line's outputs in a directory of its own. "shared"
-# puts every line's in one tree for the run.
-# outputs_layout = "per-line"
-
-# How often a running line's logs and outputs are copied out, at least
-# "10m". Default: only when the line ends.
-# outputs_every = "30m"
-
-# The file the image is built from. Default: Containerfile, or else
-# Dockerfile, at the root.
-# dockerfile = "Dockerfile"
