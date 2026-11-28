@@ -29,7 +29,7 @@ class Config:
     # Variables of each container's environment. Default: none.
     env: dict[str, str] | None = None
     # The longest the line may run, such as "90m". Default: the server's.
-    time: str | None = None
+    timeout: int | None = None  # minutes
     # Times the line goes back to the queue if its machine is lost, 0 to 5.
     # Default: 0.
     retries: int | None = None

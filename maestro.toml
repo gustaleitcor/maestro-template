@@ -11,7 +11,7 @@ lines = [
 ]
 
 # More lines, computed: one per string that genvrs() yields in this file.
-# Its class Config can change outputs, cpus, memory, env, time and retries
+# Its class Config can change outputs, cpus, memory, env, timeout and retries
 # for each line.
 generator = "genvrs.py"
 
@@ -26,7 +26,7 @@ memory = 512
 # error. main.py reads it from MAESTRO_TIME and ends its search 15 seconds
 # before, so "large --time-limit 120" stops on its own. Default: the server's
 # limit, a week unless the administrator set another.
-time = "2m"
+timeout = 2
 
 # How many times a line goes back to the queue when its machine is lost under
 # it. A solve can start over from the beginning. 0 to 5. Default: 0.
