@@ -16,7 +16,7 @@ import random
 from collections.abc import Generator
 from typing import NamedTuple
 
-# With maestro.toml's 4 lines of parameters, a run of 1000. Maestro takes up
+# With maestro.toml's 4 lines, a run of 1000. Maestro takes up
 # to 5000, but ten runs show more of the queue than two.
 LINES = 996
 SEED = 2026
@@ -52,7 +52,7 @@ FAIL_EVERY = 100
 
 
 class Config:
-    """How each line runs: the keys of maestro.toml but machines, parameters
+    """How each line runs: the keys of maestro.toml but machines, lines
     and generator. None is maestro.toml's value, or its default; anything
     else overrides it. Each line runs with what the class holds when genvrs
     yields it."""

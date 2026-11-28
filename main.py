@@ -1,7 +1,7 @@
 """Takes up a container's CPUs and memory for a while, and writes report.json.
 
 It does no useful work: it is a stress test of Maestro's scheduler. Its
-arguments are one line of `parameters` from maestro.toml, or one that
+arguments are one of the `lines` of maestro.toml, or one that
 genvrs.py yielded: `sleep 30`, `mix 90 --fraction 0.7 --samples`.
 
   sleep  waits, holding nothing: the line only reserves its cpus and memory

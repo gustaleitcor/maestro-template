@@ -9,7 +9,7 @@ lines of very different sizes.
 | File | What it is |
 | --- | --- |
 | `Dockerfile` | Builds the image: Python and `main.py`, nothing to install |
-| `maestro.toml` | One line of `parameters` per mode, the default `cpus`, `memory`, `time`, `retries`, `env` and `outputs` |
+| `maestro.toml` | One of the `lines` per mode, the default `cpus`, `memory`, `time`, `retries`, `env` and `outputs` |
 | `genvrs.py` | Computes 996 more lines, which makes 1000. Each gets a shape, a mode and a time, drawn from a fixed seed, and its own `cpus`, `memory`, `env` and `outputs` through `Config` |
 | `main.py` | The program: `sleep`, `burn`, `hold` or `mix` for some seconds |
 

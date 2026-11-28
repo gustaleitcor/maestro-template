@@ -11,7 +11,7 @@
 # One container per line. A line replaces the image's CMD, so main.py gets it
 # as its arguments. No shell runs it: quotes group words, nothing else.
 # One of each mode, at maestro.toml's cpus and memory.
-parameters = [
+lines = [
   "sleep 30",
   "burn 30",
   "hold 30 --fraction 0.5",
@@ -41,7 +41,7 @@ retries = 2
 # Variables of each container's environment, besides Maestro's own
 # MAESTRO_CPUS, MAESTRO_MEMORY and the like, which main.py reads. Default:
 # none. The generator's lines set their own instead.
-env = { STRESS_LINE = "parameters", STRESS_SHAPE = "default" }
+env = { STRESS_LINE = "maestro.toml", STRESS_SHAPE = "default" }
 
 # Copied out of each container when it ends. What it prints is always kept.
 # Lines run with --samples also keep samples.csv, which genvrs.py adds.
