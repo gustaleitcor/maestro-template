@@ -16,7 +16,7 @@ class Config:
     cpus: int | None = None
     memory: int | None = None
     env: dict[str, str] | None = None
-    time: str | None = None
+    timeout: int | None = None  # minutes
     retries: int | None = None
 
 
