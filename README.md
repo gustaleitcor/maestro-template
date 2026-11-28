@@ -9,8 +9,8 @@ lines of very different sizes.
 | File | What it is |
 | --- | --- |
 | `Dockerfile` | Builds the image: Python and `main.py`, nothing to install |
-| `maestro.toml` | One of the `lines` per mode, the default `cpus`, `memory`, `time`, `retries`, `env` and `outputs` |
-| `genvrs.py` | Computes 996 more lines, which makes 1000. Each gets a shape, a mode and a time, drawn from a fixed seed, and its own `cpus`, `memory`, `env` and `outputs` through `Config` |
+| `maestro.toml` | One of the `lines` per mode, the default `cpus`, `memory`, `timeout`, `retries`, `env` and `outputs` |
+| `genvrs.py` | Computes 996 more lines, which makes 1000. Each gets a shape, a mode and a run time, drawn from a fixed seed, and its own `cpus`, `memory`, `env` and `outputs` through `Config` |
 | `main.py` | The program: `sleep`, `burn`, `hold` or `mix` for some seconds |
 
 The lines run on any machine. The largest asks for 10 cores and 10 GB.
@@ -42,7 +42,7 @@ And the modes, what `main.py` does with them:
 Lines last 10 s to 2 min, the `half` and `whole` ones twice that: about 21
 minutes of 120 cores, were they packed perfectly. One in ten runs with
 `--samples` and also keeps `samples.csv`; every hundredth ends with
-`--exit-code 3`, so that a run has failed lines to show. Every line may run for 10 minutes (`time`). A line
+`--exit-code 3`, so that a run has failed lines to show. Every line may run for 10 minutes (`timeout`). A line
 whose machine is lost goes back to the queue, up to twice (`retries`), so
 restarting a machine in the middle of a run loses none of its lines.
 

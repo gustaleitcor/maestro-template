@@ -31,7 +31,7 @@ memory = 512
 # The longest a line may run. Maestro stops it after that, keeps its logs and
 # outputs, and ends it as error. Default: the server's limit, a week unless
 # the administrator set another. No line here needs more than 4 minutes.
-time = "10m"
+timeout = 10
 
 # How many times a line goes back to the queue when its machine is lost under
 # it: restarted, removed, or its container gone. 0 to 5. Default: 0, which
